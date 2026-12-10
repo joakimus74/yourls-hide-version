@@ -50,3 +50,9 @@ Klona det här arkivet till `user/plugins/yourls-hide-version` och aktivera **Hi
 Ersättningsvärdet är en kort hash av versionen och `YOURLS_SITE`. Webbläsare hämtar ändå nya filer vid en uppgradering, och den publika HTML-koden nämner inte versionen.
 
 Cacha inte HTML-svaret. En cache som Varnish visar det gamla versionsnumret tills cachen rensas. Cacha inte `yourls-loader.php`.
+
+## How AI was used
+
+This plugin was built with heavy AI assistance, using Cursor cloud agents in December 2026. The exact model version for each change was not recorded. I (Joakim Uppsäll-Sjögren) decided what it should do, wrote the requirements, including the accessibility goals, and tested it on my own live YOURLS install. Most of the code, tests and documentation were written by the AI agents, which is why the commits are by `Cursor Agent`. Every change was checked against the automated tests before it was published.
+
+If you find a bug or a security issue, please open an issue.
