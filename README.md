@@ -1,5 +1,7 @@
 # Hide Version for YOURLS
 
+[![Listed in Awesome YOURLS!](https://img.shields.io/badge/Awesome-YOURLS-C5A3BE)](https://github.com/YOURLS/awesome-yourls/)
+
 Visitors who are not signed in no longer see the YOURLS version. The footer text, the generator meta tag, and the `?v=` query on stylesheets and scripts lose the version number. A signed-in user still sees the version in the footer, and the page source is left unchanged for that user.
 
 License: MIT.
